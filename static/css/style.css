@@ -1,0 +1,23 @@
+body{
+    background:#f4f6f9;
+    font-family:Arial, sans-serif;
+}
+
+.hero{
+    background:linear-gradient(135deg,#007bff,#6610f2);
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+}
+
+img{
+    max-height:500px;
+    object-fit:cover;
+}
